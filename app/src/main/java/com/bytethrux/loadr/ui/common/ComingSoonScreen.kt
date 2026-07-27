@@ -132,11 +132,11 @@ fun ComingSoonScreen(
 
 @Composable
 private fun iconFor(title: String): ImageVector = when (title) {
-    "Quick Dial" -> Icons.Outlined.DialerSip
-    "Auto Renewals" -> Icons.Outlined.Autorenew
+//    "Quick Dial" -> Icons.Outlined.DialerSip
+//    "Auto Renewals" -> Icons.Outlined.Autorenew
     "Site Link" -> Icons.Outlined.Link
     "Subscriptions" -> Icons.Outlined.CardMembership
     "AutoReplies" -> Icons.AutoMirrored.Outlined.Reply
-    "Community" -> Icons.Outlined.Group
+//    "Community" -> Icons.Outlined.Group
     else -> Icons.Outlined.RocketLaunch
 }
