@@ -765,12 +765,12 @@ private fun LoadrDrawer(
     val items = listOf(
         "Home" to androidx.compose.material.icons.Icons.Outlined.Home,
         "Offers" to androidx.compose.material.icons.Icons.Outlined.Storefront,
-        "Quick Dial" to androidx.compose.material.icons.Icons.Outlined.DialerSip,
-        "Auto Renewals" to androidx.compose.material.icons.Icons.Outlined.Autorenew,
+//        "Quick Dial" to androidx.compose.material.icons.Icons.Outlined.DialerSip,
+//        "Auto Renewals" to androidx.compose.material.icons.Icons.Outlined.Autorenew,
         "Site Link" to androidx.compose.material.icons.Icons.Outlined.Link,
         "Subscriptions" to androidx.compose.material.icons.Icons.Outlined.CardMembership,
         "AutoReplies" to androidx.compose.material.icons.Icons.Outlined.Reply,
-        "Community" to androidx.compose.material.icons.Icons.Outlined.Group,
+//        "Community" to androidx.compose.material.icons.Icons.Outlined.Group,
         "Settings" to androidx.compose.material.icons.Icons.Outlined.Settings,
     )
 
